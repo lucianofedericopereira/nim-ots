@@ -1,4 +1,4 @@
-<img src="assets/logo.png">
+<img src="assets/logo.png" height="200px">
 
 # opentimestamps-nim
 
