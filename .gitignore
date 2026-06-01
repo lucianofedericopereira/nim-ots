@@ -1,0 +1,6 @@
+/bin/
+/ots
+nimcache/
+*.bak
+tests/test_serialize
+tests/test_proof
